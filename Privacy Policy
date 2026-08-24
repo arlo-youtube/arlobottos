@@ -1,0 +1,39 @@
+### Privacy Policy for [Arlo Bot]
+
+Effective Date: [8/24/26] 
+
+This Privacy Policy explains how [Insert Bot Name] ("we", "our", or "the Bot") collects, uses, and protects your information when you interact with the Bot or use it in a Discord server. By using the Bot, you agree to the practices described in this policy. 
+
+### 1. Information We Collect
+
+The Bot may access and process specific data provided by the Discord API to function correctly: 
+
+* **User Identification:** User IDs, usernames, and avatars.
+* **Server Data:** Guild IDs, channel IDs, role IDs, and server settings configuration.
+* **Message Content:** Content of messages sent in channels where the Bot has permission to read, solely for the purpose of executing commands.
+
+### 2. How We Use Your Information
+
+We use the collected data strictly to: 
+
+* Operate, maintain, and provide the core features of the Bot.
+* Respond to user commands and interactions.
+* Troubleshoot errors and improve bot performance.
+
+### 3. Data Storage and Security
+
+* **Retention:** We only store data for as long as necessary to provide the Bot's services. Temporary data is cleared from memory regularly.
+* **Security:** We implement basic security measures to protect stored configuration data. However, no electronic transmission or storage is 100% secure.
+* **Third Parties:** We do not sell, trade, or share your data with external third parties.
+
+### 4. User Rights and Data Deletion
+
+You have the right to request the removal of your data. To have your server data or user data deleted from our system, please: 
+
+* Use the data deletion command (if available, e.g., /delete-my-data).
+* Contact the Bot developer directly or join our support server.
+* Remove (kick/ban) the Bot from your server, which will stop all data collection for that server.
+
+### 5. Updates to This Policy
+
+We may update this Privacy Policy from time to time. Continued use of the Bot after updates constitutes acceptance of the new policy.
